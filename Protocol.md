@@ -50,8 +50,7 @@ integer.
 The `ka(a, c)` method is the function that actually _does_ something with the server array, and is still being analyzed (it is extremely obfuscated though).
 
 We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset +8 bits/+1 byte) appears to be 
-a packet counter.
-This "counter" sequence starts from around 144 and counts up to 255, then wraps back around. 
+a packet counter. The "counter" sequence starts from around 144 and counts up to 255, then wraps back around. 
  * This might be how the client keeps all the packets in order. 
 
 Unfortunately, server-to-client communication remains largely undeciphered.
