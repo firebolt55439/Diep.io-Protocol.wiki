@@ -17,6 +17,8 @@ would like to modify the packet sent to the server, simply modify `data`, which 
 returned by the function and sent to the server.
 
 Similarly, to intercept/modify packets sent by the server, use the function `handleRecvData(event, proxiedRecv)`.
-The `event` variable is simply the Javascript WebSocket event; to access the data, use `event.data`. For
-alerting the data, all you have to do is modify `event.data`. If you would like to send the client more of
-your own data (e.g. custom packets, etc.), use `proxiedRecv.call(this, customEvent)`.
+
+The `event` variable is simply the Javascript WebSocket event; to access the data, use `event.data`. 
+For altering the data, all you have to do is modify `event.data`. 
+
+If you would like to send the client custom packets or such in order to observe the client's response, etc., use `proxiedRecv.call(this, customEvent)`.
