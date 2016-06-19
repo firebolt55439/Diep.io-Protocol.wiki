@@ -3,7 +3,8 @@ The client always sends the server a Javascript Int8Array (an array of 8-bit sig
 packets' functionality depends on their length:
 * A packet of length 1 will simply be [5] (e.g. array of size 1 with only the number 5). These appears to be a heartbeat/keep-alive message and not relevant for anything else.
 
-* A packet of length 2 appears to be sent twice when you upgrade a parameter (for example, movement speed) and take the forms [3, X] then [3, Y]. Each combination of X and Y is a unique upgrade. So far, we have mapped X=0 and Y=12 to be the upgrade for Health Regen, but there is a separate page on this.
+* A packet of length 2 appears to be sent twice when you upgrade a parameter (for example, movement speed) and take the forms [3, X] then [3, Y].
+ * Each combination of X and Y is a unique upgrade. So far, we have mapped X=0 and Y=12 to be the upgrade for Health Regen, but there is a separate page on this.
 * A packet of length 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
 
 * A packet of length 7 also is only sent when viewing the spawn screen, but this one is sent when the cursor _is_ moving (as opposed to starting to move).
