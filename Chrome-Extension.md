@@ -1,7 +1,9 @@
 # About
-This chrome extension allows for snooping on two-way traffic between the diep.io client
-(Javascript) and the server (unknown language, most likely node.js or C/C++). All
-packets have been discovered by snooping with this extension.
+The Chrome extension allows for snooping on two-way traffic between the diep.io client
+(written in Javascript, primarily in `d.js`) and the server (written in an unknown language, 
+most likely node.js or C/C++). 
+
+All packets/protocol information so far has been discovered by using this extension.
 
 # Set-Up Instructions
 To set up this extension and modify it, go to chrome://extensions and click "Load
