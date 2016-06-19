@@ -1,3 +1,10 @@
+# General Protocol Information
+The diep.io client and server communicate by means of HTML5 Websockets, a low-overhead
+protocol that allows for two-way information exchange and "push notifications". In fact,
+the provided Chrome extension takes advantage of this fact by "wrapping" the
+Javascript websocket send/onmessage methods in order to snoop on the
+connection before any encryption, etc. is added.
+
 # Client-to-Server Communication Protocol
 The client always sends the server a Javascript Int8Array (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
@@ -16,4 +23,24 @@ packets' functionality depends on their length:
  * Your tank location (I believe the server also keeps track of this though)
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
+* A packet of variable length where the first number is always 2 that contains the ASCII code
+for the name you send in the array followed by a '\0' (e.g. number 0 at the end of the array).
+
 * More to come as soon as we figure them out!
+
+# Server-to-Client Communication Protocol
+The server sends the client an ArrayBuffer, with the difference being that these appear
+to have random length, but do somehow communicate the locations/types of other tanks/shapes/etc. Note
+that we have not deciphered much of the server-to-client protocol yet.
+In the client JS code (filename: d.js), the (prettified) section of code responsible for
+handling server communications is:
+`b.onmessage = function(a) {
+  a = new Uint8Array(a.data);
+  var c = D(a.length);
+  ka(a, c);
+  b.events.push([1, c, a.length]);
+  va()
+}`
+Interestingly enough, the `b.events.push([1, c, a.length])` line always appears to push [1, INTEGER1, INTEGER2], with INTEGER1 being computed by the D(...) method that does some complicated number crunching and returns "c". The ka(..., ...) method is the function that actually _does_ something with the server array, and we are focusing our efforts there.
+
+We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset +8 bits/+1 byte) appears to be a packet counter that goes from 144(ish) to 255, then wraps back around. This might be how the client keeps all the packets in order. Server-to-client communication is still largely undeciphered however.
