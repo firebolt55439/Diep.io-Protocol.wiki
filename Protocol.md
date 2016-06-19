@@ -11,6 +11,9 @@ packets' functionality depends on their length:
 
 * A packet of length 8 has an unknown purpose, but we have observed length-8 packets (just not sure what they do yet).
 
-* A packet of length 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about your cursor location and angle (e.g. 120 degrees from the center, etc.), your tank location, and your viewing window (e.g. my top-left corner is at 230x620, and my window size is 1080x1120, so send me all tanks/bullets/etc. in that area).
+* A packet of length 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about: 
+ * Your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
+ * Your tank location (I believe the server also keeps track of this though)
+ * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
 * More to come as soon as we figure them out!
