@@ -44,6 +44,9 @@ b.onmessage = function(a) {
 	va()
 }
 ```
-Interestingly enough, the `b.events.push([1, c, a.length])` line always appears to push [1, INTEGER1, INTEGER2], with INTEGER1 being computed by the D(...) method that does some complicated number crunching and returns "c". The ka(..., ...) method is the function that actually _does_ something with the server array, and we are focusing our efforts there.
+Interestingly enough, the `b.events.push([1, c, a.length])` line always appears to push [1, INTEGER1, INTEGER2]. INTEGER1 is computed by the `D(a.length)` method that does some complicated number crunching and returns an 
+integer. The ka(..., ...) method is the function that actually _does_ something with the server array, and is still being analyzed (it is extremely obfuscated though).
 
-We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset +8 bits/+1 byte) appears to be a packet counter that goes from 144(ish) to 255, then wraps back around. This might be how the client keeps all the packets in order. Server-to-client communication is still largely undeciphered however.
+We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset +8 bits/+1 byte) appears to be 
+a packet counter that goes from 144(ish) to 255, then wraps back around. This might be how the client keeps all
+the packets in order. For the most part, server-to-client communication is still undeciphered unfortunately.
