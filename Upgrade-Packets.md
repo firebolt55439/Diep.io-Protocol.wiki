@@ -8,4 +8,4 @@ Whenever you perform an upgrade, the client sends the server 2 packets:
 Each unique combination of the two numbers X and Y appears to map to a
 separate upgrade parameter.
 1. Health Regen: X=0 and Y=12.
-2. (still working on mapping the rest!)
+1. (still working on mapping the rest!)
