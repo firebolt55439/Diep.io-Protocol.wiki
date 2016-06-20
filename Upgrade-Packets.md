@@ -31,7 +31,7 @@ form `[4, Y]`, where Y corresponds to a certain tank.
 
 We are still mapping out the Y-values, but the ones we know are as follows:
 
-### Sniper Class
+### Sniper Class (Incomplete)
 
 1. ##### Level 15
  1. **Sniper:** `Y = 12`
@@ -54,7 +54,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
  5. **Manager:** ???
 
-### Twin Class
+### Twin Class (Incomplete)
 
 1. ##### Level 15
  1. **Twin:** `Y = 2`
@@ -75,7 +75,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
  4. **Octo Tank:** ???
 
-### Machine Gun Class
+### Machine Gun Class (Complete)
 
 1. ##### Level 15
  1. **Machine Gun:** `Y = 14`
@@ -88,7 +88,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 3. ##### Level 45
  1. **Hybrid:** `Y = 50`
 
-### Flank Guard Class
+### Flank Guard Class 
 
 1. ##### Level 15
  1. **Flank Guard:** `Y = 16`
@@ -96,6 +96,17 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 2. ##### Level 30
  1. **Tri-Angle:** `Y = 18`
 
+ 2. **Quad Tank:** ???
+
+ 3. **Twin Flank:** ???
+
 3. ##### Level 45
+ 1. **Triple Twin:** ???
+
+ 2. **Octo Tank:** ???
+
+ 3. **Booster:** ???
+
+ 4. **Fighter:** ???
  
 _(More tanks to come!)_
