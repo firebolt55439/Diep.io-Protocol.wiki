@@ -8,7 +8,7 @@ takes advantage of this fact in order to snoop on the connection without worryin
 # Client-to-Server Communication Protocol
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
-* A packet of length 1 will simply be [5] (e.g. array of size 1 with only the number 5). These appears to be a heartbeat/keep-alive message and not relevant for anything else.
+* A packet of length 1 will simply be an array of size 1 containing only the number 5. These appears to be a heartbeat/keep-alive message and not relevant for anything else.
 
 * A packet of length 2 is sent when you upgrade a parameter (for example, movement speed) and takes the forms [3, X]. More information on parameter upgrade packets is available on its own wiki page.
  * Each combination of X and Y is a unique upgrade. So far, we have mapped X=0 and Y=12 to be the upgrade for Health Regen, but there is a separate page on this.
