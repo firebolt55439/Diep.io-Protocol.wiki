@@ -48,3 +48,5 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 9. Gunner: `Y = 40`
 
 10. Hunter: `Y = 38`
+
+11. (More to come!)
