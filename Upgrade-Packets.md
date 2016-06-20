@@ -31,7 +31,9 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
 1. Sniper Class
  1. Sniper: `Y = 12`
+
  2. Overseer: `Y = 22`
+
  3. Hunter: `Y = 38`
 
 2. Twin Class
@@ -40,11 +42,14 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 3. Machine Gun Class
  1. Machine Gun: `Y = 14`
  2. Destroyer: `Y = 20`
+
  3. Hybrid: `Y = 50`
+
  4. Gunner: `Y = 40`
 
 4. Flank Guard Class
  1. Flank Guard: `Y = 16`
+
  2. Tri-Angle: `Y = 18`
 
 5. (More tanks to come!)
