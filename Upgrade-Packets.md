@@ -30,26 +30,21 @@ form `[4, Y]`, where Y corresponds to a certain tank.
 We are still mapping out the Y-values, but the ones we know are as follows:
 
 1. Sniper Class
- 1. Test
+ 1. Sniper: `Y = 12`
+ 2. Overseer: `Y = 22`
+ 3. Hunter: `Y = 38`
 
-1. Twin: `Y = 2`
+2. Twin Class
+ 1. Twin: `Y = 2`
 
-2. Sniper: `Y = 12`
+3. Machine Gun Class
+ 1. Machine Gun: `Y = 14`
+ 2. Destroyer: `Y = 20`
+ 3. Hybrid: `Y = 50`
+ 4. Gunner: `Y = 40`
 
-3. Machine Gun: `Y = 14`
+4. Flank Guard Class
+ 1. Flank Guard: `Y = 16`
+ 2. Tri-Angle: `Y = 18`
 
-4. Flank Guard: `Y = 16`
-
-5. Overseer: `Y = 22`
-
-6. Tri-Angle: `Y = 18`
-
-7. Destroyer: `Y = 20`
-
-8. Hybrid: `Y = 50`
-
-9. Gunner: `Y = 40`
-
-10. Hunter: `Y = 38`
-
-11. (More to come!)
+5. (More tanks to come!)
