@@ -24,3 +24,5 @@ The `event` variable is simply the Javascript WebSocket event; to access the dat
 For altering the data, all you have to do is modify `event.data`. 
 
 If you would like to send the client custom packets or such in order to observe the client's response, etc., use `proxiedRecv.call(this, customEvent)`.
+
+Remember to navigate to `chrome://extensions` and click "Reload" after any changes to the code!
