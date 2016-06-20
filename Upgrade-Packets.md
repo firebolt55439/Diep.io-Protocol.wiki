@@ -31,7 +31,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
 1. Sniper Class
  1. Level 15
-  a. Sniper: `Y = 12`
+  i. Sniper: `Y = 12`
  2. Level 30
   a. Overseer: `Y = 22`
   b. Hunter: `Y = 38`
