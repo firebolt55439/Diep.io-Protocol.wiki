@@ -1,13 +1,17 @@
 _Note: Please read the "Protocol" page to familiarize yourself with the client-to-server_
 _protocol before reading this page._
 # Upgrade Mechanism
-Whenever you perform an upgrade, the client sends the server 2 packets:
+Whenever you perform an upgrade, the client sends the server a packet, which
+is an array of the form `[3, X]`, where X is a unique number corresponding
+to an upgrade parameter.
 
-1. The first packet is an array of the form [3, X], where X is the first index.
-2. The second packet is an array of the form [3, Y], where Y is the second index corresponding to an upgrade.
+The values of X and their corresponding upgrade parameters are as follows:
 
-Each unique combination of the two numbers X and Y appears to map to a
-separate upgrade parameter.
-
-1. Health Regen: X=0 and Y=12.
-2. (still working on mapping the rest!)
+1. Health Regen: X=14
+2. Max Health: X=12
+3. Body Damage: X=10
+4. Bullet Speed: X=8
+5. Bullet Penetration: X=6
+6. Bullet Damage: X=4
+7. Reload: X=2
+8. Movement Speed: X=0
