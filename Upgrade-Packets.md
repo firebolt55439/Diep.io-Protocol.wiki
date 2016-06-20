@@ -44,7 +44,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 ### Twin Class
 
 1. Level 15
- 1. Twin: `Y = 2`
+ 1. **Twin:** `Y = 2`
 
 2. Level 30
 
@@ -53,23 +53,23 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 ### Machine Gun Class
 
 1. Level 15
- 1. Machine Gun: `Y = 14`
+ 1. **Machine Gun:** `Y = 14`
 
 2. Level 30
- 1. Destroyer: `Y = 20`
+ 1. **Destroyer:** `Y = 20`
 
- 2. Gunner: `Y = 40`
+ 2. **Gunner:** `Y = 40`
 
 3. Level 45
- 1. Hybrid: `Y = 50`
+ 1. **Hybrid:** `Y = 50`
 
 ### Flank Guard Class
 
 1. Level 15
- 1. Flank Guard: `Y = 16`
+ 1. **Flank Guard:** `Y = 16`
 
 2. Level 30
- 1. Tri-Angle: `Y = 18`
+ 1. **Tri-Angle:** `Y = 18`
 
 3. Level 45
  
