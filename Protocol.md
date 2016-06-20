@@ -3,7 +3,7 @@ The diep.io client and server communicate by means of HTML5 Websockets, a low-ov
 protocol that allows for two-way information exchange and "push notifications". 
 
 By "wrapping" the Javascript WebSocket `send` and `onmessage` methods, the provided Chrome extension 
-can snoop on the connection (e.g. view/modify packets to/from the server) without worrying about encryption.
+can snoop on the connection (e.g. view and modify packets to/from the server) without worrying about encryption.
 
 # Client-to-Server Communication Protocol
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
