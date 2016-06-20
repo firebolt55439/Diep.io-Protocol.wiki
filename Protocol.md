@@ -25,16 +25,16 @@ packets' functionality depends on their length:
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
 * A packet of variable length where the first number is always 2 that contains the ASCII code
-for the name you send in the array followed by a '\0' (e.g. number 0 at the end of the array).
+for the name you send in the array followed by a `\0` (e.g. number 0 at the end of the array).
 
 * More to come as soon as we figure them out!
 
 # Server-to-Client Communication Protocol
-The server sends the client an ArrayBuffer, with the difference being that these appear to have random length,
+The server sends the client an `ArrayBuffer`, with the difference being that these appear to have random length,
 but do somehow communicate the locations/types of other tanks/shapes/etc. Note that we have not deciphered 
 much of the server-to-client protocol yet.
 
-In the client JS code (filename: d.js), the (prettified) section of code responsible for
+In the client JS code (filename: `d.js`), the (prettified) section of code responsible for
 handling server communications is:
 ```
 b.onmessage = function(a) {
@@ -50,7 +50,7 @@ integer.
 
 The `ka(a, c)` method is the function that actually _does_ something with the server array, and is still being analyzed (it is extremely obfuscated though).
 
-We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset +8 bits/+1 byte) appears to be 
+We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset `+8 bits`/`+1 byte`) appears to be 
 a packet counter. The "counter" sequence starts from around 144 and counts up to 255, then wraps back around. 
  * This might be how the client keeps all the packets in order. 
 
