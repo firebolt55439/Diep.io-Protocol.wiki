@@ -27,6 +27,8 @@ The values of X and their corresponding upgrade parameters are as follows:
 When you perform a tank upgrade, the client sends the server an array of the 
 form `[4, Y]`, where Y corresponds to a certain tank.
 
+![Diep.io Tank Tree](http://vignette4.wikia.nocookie.net/diepio/images/0/0a/Lol.o.png/revision/latest/scale-to-width-down/670?cb=20160612003001)
+
 We are still mapping out the Y-values, but the ones we know are as follows:
 
 ### Sniper Class
