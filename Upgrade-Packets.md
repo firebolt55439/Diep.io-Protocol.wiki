@@ -1,6 +1,6 @@
 _Note: Please read the "Protocol" page to familiarize yourself with the client-to-server_
 _protocol before reading this page._
-# Upgrade Mechanism
+# Parameter Upgrades
 Whenever you perform an upgrade, the client sends the server a packet, which
 is an array of the form `[3, X]`, where X is a unique number corresponding
 to an upgrade parameter.
@@ -22,3 +22,17 @@ The values of X and their corresponding upgrade parameters are as follows:
 7. Reload: `X = 2`
 
 8. Movement Speed: `X = 0`
+
+# Tank Upgrades
+When you perform a tank upgrade, the client sends the server an array of the 
+form `[4, X]`, where Y corresponds to a certain tank.
+
+We are still mapping out the Y-values, but the ones we know are as follows:
+
+1. Twin: `Y = 2`
+
+2. Sniper: `Y = 12`
+
+3. Machine Gun: `Y = 14`
+
+4. Flank Guard: `Y = 16`
