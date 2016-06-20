@@ -29,7 +29,8 @@ form `[4, Y]`, where Y corresponds to a certain tank.
 
 We are still mapping out the Y-values, but the ones we know are as follows:
 
-Sniper Class
+### Sniper Class
+
 1. Level 15
  1. Sniper: `Y = 12`
 2. Level 30
