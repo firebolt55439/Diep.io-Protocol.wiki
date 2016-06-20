@@ -36,3 +36,15 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 3. Machine Gun: `Y = 14`
 
 4. Flank Guard: `Y = 16`
+
+5. Overseer: `Y = 22`
+
+6. Tri-Angle: `Y = 18`
+
+7. Destroyer: `Y = 20`
+
+8. Hybrid: `Y = 50`
+
+9. Gunner: `Y = 40`
+
+10. Hunter: `Y = 38`
