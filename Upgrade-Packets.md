@@ -29,6 +29,9 @@ form `[4, Y]`, where Y corresponds to a certain tank.
 
 We are still mapping out the Y-values, but the ones we know are as follows:
 
+1. Sniper Class
+ 1. Test
+
 1. Twin: `Y = 2`
 
 2. Sniper: `Y = 12`
