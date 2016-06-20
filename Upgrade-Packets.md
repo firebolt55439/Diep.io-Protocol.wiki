@@ -88,7 +88,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 3. ##### Level 45
  1. **Hybrid:** `Y = 50`
 
-### Flank Guard Class 
+### Flank Guard Class (Incomplete)
 
 1. ##### Level 15
  1. **Flank Guard:** `Y = 16`
@@ -108,5 +108,3 @@ We are still mapping out the Y-values, but the ones we know are as follows:
  3. **Booster:** ???
 
  4. **Fighter:** ???
- 
-_(More tanks to come!)_
