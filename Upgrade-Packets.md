@@ -25,7 +25,7 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 # Tank Upgrades
 When you perform a tank upgrade, the client sends the server an array of the 
-form `[4, X]`, where Y corresponds to a certain tank.
+form `[4, Y]`, where Y corresponds to a certain tank.
 
 We are still mapping out the Y-values, but the ones we know are as follows:
 
