@@ -60,8 +60,20 @@ We are still mapping out the Y-values, but the ones we know are as follows:
  1. **Twin:** `Y = 2`
 
 2. ##### Level 30
+ 1. **Quad Tank:** ???
+
+ 2. **Twin Flank:** ???
+
+ 3. **Triple Shot:** ???
 
 3. ##### Level 45
+ 1. **Triplet:** ???
+
+ 2. **Penta Shot:** ???
+
+ 3. **Triple Twin:** ???
+
+ 4. **Octo Tank:** ???
 
 ### Machine Gun Class
 
