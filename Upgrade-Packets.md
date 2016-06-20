@@ -9,19 +9,19 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 1. **Health Regen:** `X = 14`
 
-2. **Max Health**: `X = 12`
+2. **Max Health:** `X = 12`
 
-3. **Body Damage**: `X = 10`
+3. **Body Damage:** `X = 10`
 
-4. **Bullet Speed**: `X = 8`
+4. **Bullet Speed:** `X = 8`
 
-5. **Bullet Penetration**: `X = 6`
+5. **Bullet Penetration:** `X = 6`
 
-6. **Bullet Damage**: `X = 4`
+6. **Bullet Damage:** `X = 4`
 
-7. **Reload**: `X = 2`
+7. **Reload:** `X = 2`
 
-8. **Movement Speed**: `X = 0`
+8. **Movement Speed:** `X = 0`
 
 # Tank Upgrades
 When you perform a tank upgrade, the client sends the server an array of the 
