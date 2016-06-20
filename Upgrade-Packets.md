@@ -7,8 +7,8 @@ to an upgrade parameter.
 
 The values of X and their corresponding upgrade parameters are as follows:
 
-1. Health Regen: X=14
-2. Max Health: X=12
+1. X = 14: Health Regen
+2. X = 12: Max Health
 3. Body Damage: X=10
 4. Bullet Speed: X=8
 5. Bullet Penetration: X=6
