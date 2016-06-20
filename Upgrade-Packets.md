@@ -44,13 +44,15 @@ We are still mapping out the Y-values, but the ones we know are as follows:
  3. **Hunter:** `Y = 38`
 
 3. ##### Level 45
- 1. **Stalker:** ???
+ 1. **Ranger:** ???
 
- 2. **Overlord:** ???
+ 2. **Stalker:** ???
 
- 3. **Necromancer:** ???
+ 3. **Overlord:** ???
 
- 4. **Manager:** ???
+ 4. **Necromancer:** ???
+
+ 5. **Manager:** ???
 
 ### Twin Class
 
