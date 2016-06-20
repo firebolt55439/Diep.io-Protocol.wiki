@@ -38,20 +38,29 @@ We are still mapping out the Y-values, but the ones we know are as follows:
  2. Hunter: `Y = 38`
 3. Level 45
 
-Twin Class
+### Twin Class
+
+1. Level 15
  1. Twin: `Y = 2`
+2. Level 30
+3. Level 45
 
-Machine Gun Class
+### Machine Gun Class
+
+1. Level 15
  1. Machine Gun: `Y = 14`
- 2. Destroyer: `Y = 20`
+2. Level 30
+ 1. Destroyer: `Y = 20`
+ 2. Gunner: `Y = 40`
+3. Level 45
+ 1. Hybrid: `Y = 50`
 
- 3. Hybrid: `Y = 50`
+### Flank Guard Class
 
- 4. Gunner: `Y = 40`
-
-Flank Guard Class
+1. Level 15
  1. Flank Guard: `Y = 16`
-
- 2. Tri-Angle: `Y = 18`
-
-5. (More tanks to come!)
+2. Level 30
+ 1. Tri-Angle: `Y = 18`
+3. Level 45
+ 
+_(More tanks to come!)_
