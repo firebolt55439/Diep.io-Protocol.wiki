@@ -7,7 +7,7 @@ to an upgrade parameter.
 
 The values of X and their corresponding upgrade parameters are as follows:
 
-1. Health Regen: `X = 14`
+1. **Health Regen**: `X = 14`
 
 2. Max Health: `X = 12`
 
