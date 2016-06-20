@@ -31,10 +31,10 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
 1. Sniper Class
  1. Level 15
-  1. Sniper: `Y = 12`
+  a. Sniper: `Y = 12`
  2. Level 30
-  1. Overseer: `Y = 22`
-  2. Hunter: `Y = 38`
+  a. Overseer: `Y = 22`
+  b. Hunter: `Y = 38`
  3. Level 45
 
 2. Twin Class
