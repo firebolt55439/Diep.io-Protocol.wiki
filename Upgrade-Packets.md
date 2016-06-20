@@ -32,12 +32,12 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 ### Sniper Class
 
 1. **Level 15**
- 1. Sniper: `Y = 12`
+ 1. **Sniper:** `Y = 12`
 
 2. **Level 30**
- 1. Overseer: `Y = 22`
+ 1. **Overseer:** `Y = 22`
 
- 2. Hunter: `Y = 38`
+ 2. **Hunter:** `Y = 38`
 
 3. **Level 45**
 
