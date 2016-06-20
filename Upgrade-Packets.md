@@ -5,6 +5,8 @@ Whenever you perform an upgrade, the client sends the server a packet, which
 is an array of the form `[3, X]`, where X is a unique number corresponding
 to an upgrade parameter.
 
+![Diep.io Upgradeable Parameters](http://i.imgur.com/i08BEoX.png)
+
 The values of X and their corresponding upgrade parameters are as follows:
 
 1. **Health Regen:** `X = 14`
