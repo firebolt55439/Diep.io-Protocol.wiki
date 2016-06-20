@@ -30,11 +30,12 @@ form `[4, Y]`, where Y corresponds to a certain tank.
 We are still mapping out the Y-values, but the ones we know are as follows:
 
 1. Sniper Class
- 1. Sniper: `Y = 12`
-
- 2. Overseer: `Y = 22`
-
- 3. Hunter: `Y = 38`
+ 1. Level 15
+  1. Sniper: `Y = 12`
+ 2. Level 30
+  1. Overseer: `Y = 22`
+  2. Hunter: `Y = 38`
+ 3. Level 45
 
 2. Twin Class
  1. Twin: `Y = 2`
