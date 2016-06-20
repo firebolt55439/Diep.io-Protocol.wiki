@@ -6,6 +6,9 @@ most likely node.js or C/C++).
 All packets/protocol information so far has been discovered by using this extension.
 
 # Set-Up Instructions
+
+![Load Unpacked Ext.](http://i.imgur.com/irmGkCb.png)
+
 To set up this extension and modify it, go to chrome://extensions and click "Load
 Unpacked Extension", then navigate to this directory (you will need to clone this
 project first).
