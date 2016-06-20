@@ -45,7 +45,7 @@ b.onmessage = function(a) {
 	va()
 }
 ```
-Interestingly enough, the `b.events.push([1, c, a.length])` line always appears to push [1, INTEGER1, INTEGER2]. INTEGER1 is computed by the `D(a.length)` method that does some complicated number crunching and returns an 
+Interestingly enough, the `b.events.push([1, c, a.length])` line always appears to push [1, `INTEGER1`, `INTEGER2`]. `INTEGER1` is computed by the `D(a.length)` method that does some complicated number crunching and returns an 
 integer. 
 
 The `ka(a, c)` method is the function that actually _does_ something with the server array, and is still being analyzed (it is extremely obfuscated though).
