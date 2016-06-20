@@ -9,19 +9,19 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 1. **Health Regen**: `X = 14`
 
-2. Max Health: `X = 12`
+2. **Max Health**: `X = 12`
 
-3. Body Damage: `X = 10`
+3. **Body Damage**: `X = 10`
 
-4. Bullet Speed: `X = 8`
+4. **Bullet Speed**: `X = 8`
 
-5. Bullet Penetration: `X = 6`
+5. **Bullet Penetration**: `X = 6`
 
-6. Bullet Damage: `X = 4`
+6. **Bullet Damage**: `X = 4`
 
-7. Reload: `X = 2`
+7. **Reload**: `X = 2`
 
-8. Movement Speed: `X = 0`
+8. **Movement Speed**: `X = 0`
 
 # Tank Upgrades
 When you perform a tank upgrade, the client sends the server an array of the 
@@ -31,15 +31,15 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 
 ### Sniper Class
 
-1. Level 15
+1. **Level 15**
  1. Sniper: `Y = 12`
 
-2. Level 30
+2. **Level 30**
  1. Overseer: `Y = 22`
 
  2. Hunter: `Y = 38`
 
-3. Level 45
+3. **Level 45**
 
 ### Twin Class
 
