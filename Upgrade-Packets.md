@@ -44,7 +44,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 ### Twin Class
 
 1. ##### Level 15
- 1. ###### Twin: `Y = 2`
+ 1. **Twin:** `Y = 2`
 
 2. ##### Level 30
 
