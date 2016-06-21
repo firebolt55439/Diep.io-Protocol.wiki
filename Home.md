@@ -1,5 +1,7 @@
 Welcome to the Diep.io Protocol wiki! 
 
+![Diep.io Banner](http://proxy.keygames.com/diep.io-43201-x.jpg)
+
 All this project's knowledge of the protocol is stored here.
 
 # Getting Started
