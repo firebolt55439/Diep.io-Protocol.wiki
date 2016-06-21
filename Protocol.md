@@ -28,7 +28,7 @@ window.WebSocket.prototype.send = function(data) {
 
 # Client-to-Server Communication Protocol
 
-![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/EiXy2Bd.png)
+![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/IRS1e7o.png)
 
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
