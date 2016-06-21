@@ -32,29 +32,28 @@ window.WebSocket.prototype.send = function(data) {
 
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
-* A packet of length 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
+* An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
 
-* A packet of length 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
+* An array of size 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
  * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet of the form `[4, Y]` is sent. We are still mapping Y-values to their tank names. 
 
  * More information on parameter upgrade packets, including X and Y-values, as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
-* A packet of length 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
+* An array of size 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
 
-* A packet of length 7 also is only sent when viewing the spawn screen, but this one is sent when the cursor _is_ moving (as opposed to starting to move).
+* An array of size 7 also is only sent when viewing the spawn screen, but this one is sent when the cursor _is_ moving (as opposed to starting to move).
 
-* A packet of length 8 has an unknown purpose, but we have observed length-8 packets (just not sure what they do yet).
+* An array of size 8 has an unknown purpose, but we have observed length-8 packets (just not sure what they do yet).
 
-* A packet of length 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about: 
+* An array of size 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about: 
  * Your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
 
  * Your tank location (we believe the server also keeps track of this, however)
 
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
-* A packet of variable length where the first number is always 2 that contains the ASCII code
-for the name you send in the array followed by a `\0` (e.g. number 0 at the end of the array).
+* An array of variable size where the first number is 2 contains the ASCII code for the name you choose, followed by a `\0`. For example, if my name were "bob", the sent array would be `[2, 98, 111, 98, 0]`.
 
-* More to come as soon as we figure them out!
+* More to come as soon as we figure it out!
 
 # Server-to-Client Communication Protocol
 
