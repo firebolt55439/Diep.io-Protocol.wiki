@@ -33,6 +33,7 @@ packets' functionality depends on their length:
 
 * A packet of length 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
  * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet of the form `[4, Y]` is sent. We are still mapping Y-values to their tank names. 
+
  * More information on parameter upgrade packets, including X and Y-values, as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
 * A packet of length 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
 
