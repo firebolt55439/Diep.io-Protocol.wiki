@@ -1,10 +1,12 @@
 # General Protocol Information
 The diep.io client and server communicate by means of HTML5 Websockets, a low-overhead
 protocol that allows for two-way information exchange and "push notifications". 
+
+By "wrapping" the Javascript WebSocket `send` and `onmessage` methods, the provided Chrome extension 
+can snoop on the connection (e.g. view and modify packets to/from the server) without worrying about encryption. A relevant code sample from the extension is as follows:
 ```
 var wsInstances = new Set();
 window.WebSocket.prototype.send = function(data) {
-	// Note: Data is given as an Int8Array JS object.
 	if(!wsInstances.has(this)){
 		console.log("New WebSocket Used:");
 		console.log(this);
@@ -23,8 +25,6 @@ window.WebSocket.prototype.send = function(data) {
 	return proxiedSend.call(this, data);
 };
 ```
-By "wrapping" the Javascript WebSocket `send` and `onmessage` methods, the provided Chrome extension 
-can snoop on the connection (e.g. view and modify packets to/from the server) without worrying about encryption.
 
 # Client-to-Server Communication Protocol
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
@@ -33,7 +33,7 @@ packets' functionality depends on their length:
 
 * A packet of length 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
  * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet of the form `[4, Y]` is sent. We are still mapping Y-values to their tank names. 
- * More information on parameter upgrade packets, including X and Y-values, as well as their correpsonding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
+ * More information on parameter upgrade packets, including X and Y-values, as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
 * A packet of length 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
 
 * A packet of length 7 also is only sent when viewing the spawn screen, but this one is sent when the cursor _is_ moving (as opposed to starting to move).
@@ -42,7 +42,7 @@ packets' functionality depends on their length:
 
 * A packet of length 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about: 
  * Your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
- * Your tank location (I believe the server also keeps track of this though)
+ * Your tank location (we believe the server also keeps track of this, however)
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
 * A packet of variable length where the first number is always 2 that contains the ASCII code
