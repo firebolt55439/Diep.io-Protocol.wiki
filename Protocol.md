@@ -27,6 +27,9 @@ window.WebSocket.prototype.send = function(data) {
 ```
 
 # Client-to-Server Communication Protocol
+
+![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/EiXy2Bd.png)
+
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
 * A packet of length 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appears to be a heartbeat/keep-alive message and not relevant for anything else.
