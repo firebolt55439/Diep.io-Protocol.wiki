@@ -57,6 +57,9 @@ for the name you send in the array followed by a `\0` (e.g. number 0 at the end 
 * More to come as soon as we figure them out!
 
 # Server-to-Client Communication Protocol
+
+![Server to client communication samples](http://i.imgur.com/2WxcU8h.png)
+
 The server sends the client an `ArrayBuffer`, with the difference being that these appear to have random length,
 but do somehow communicate the locations/types of other tanks/shapes/etc. Note that we have not deciphered 
 much of the server-to-client protocol yet.
