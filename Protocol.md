@@ -32,7 +32,7 @@ window.WebSocket.prototype.send = function(data) {
 
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality depends on their length:
-* A packet of length 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appears to be a heartbeat/keep-alive message and not relevant for anything else.
+* A packet of length 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
 
 * A packet of length 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
  * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet of the form `[4, Y]` is sent. We are still mapping Y-values to their tank names. 
