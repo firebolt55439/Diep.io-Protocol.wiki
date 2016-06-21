@@ -64,6 +64,13 @@ The server sends the client an `ArrayBuffer`, with the difference being that the
 but do somehow communicate the locations/types of other tanks/shapes/etc. Note that we have not deciphered 
 much of the server-to-client protocol yet.
 
+We have discovered that that the first 2 8-bit categories appear to be a header for the message:
+ * The first 8-bit sequence contains either a 0 or a 2. If it contains a 0, it is a "regular" packet, and if it contains 2, it appears to be a special packet.
+
+ * The second 8-bit sequence is used as a "counter" if the first number is 0 (you can observe this in the image above). If the first number is 2, its function is unknown.
+
+Unfortunately, server-to-client communication remains largely undeciphered.
+
 In the client JS code (filename: `d.js`), the (prettified) section of code responsible for
 handling server communications is:
 ```
@@ -79,9 +86,3 @@ Interestingly enough, the `b.events.push([1, c, a.length])` line always appears 
 integer. 
 
 The `ka(a, c)` method is the function that actually _does_ something with the server array, and is still being analyzed (it is extremely obfuscated though).
-
-We have discovered that the second 8-bit sequence (e.g. reading 8 bits from offset `+8 bits`/`+1 byte`) appears to be 
-a packet counter. The "counter" sequence starts from around 144 and counts up to 255, then wraps back around. 
- * This might be how the client keeps all the packets in order. 
-
-Unfortunately, server-to-client communication remains largely undeciphered.
