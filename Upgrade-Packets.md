@@ -29,55 +29,55 @@ The values of X and their corresponding upgrade parameters are as follows:
 When you perform a tank upgrade, the client sends the server an array of the 
 form `[4, Y]`, where Y corresponds to a certain tank.
 
-![Diep.io Tank Tree](http://vignette4.wikia.nocookie.net/diepio/images/0/0a/Lol.o.png/revision/latest/scale-to-width-down/670?cb=20160612003001)
+![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/16213112/f6f5841e-371a-11e6-87cd-89ece1dbca6a.png)
 
-We are still mapping out the Y-values, but the ones we know are as follows:
+All the Y-values and their corresponding tanks are as follows:
 
-### Sniper Class (Incomplete)
+### Sniper Class
 
 1. ##### Level 15
  1. **Sniper:** `Y = 12`
 
 2. ##### Level 30
- 1. **Assassin:** ???
+ 1. **Assassin:** `Y = 30`
 
  2. **Overseer:** `Y = 22`
 
  3. **Hunter:** `Y = 38`
 
 3. ##### Level 45
- 1. **Ranger:** ???
+ 1. **Ranger:** `Y = 44`
 
- 2. **Stalker:** ???
+ 2. **Stalker:** `Y = 42`
 
- 3. **Overlord:** ???
+ 3. **Overlord:** `Y = 24`
 
- 4. **Necromancer:** ???
+ 4. **Necromancer:** `Y = 34`
 
- 5. **Manager:** ???
+ 5. **Manager:** `Y = 52`
 
-### Twin Class (Incomplete)
+### Twin Class
 
 1. ##### Level 15
  1. **Twin:** `Y = 2`
 
 2. ##### Level 30
- 1. **Quad Tank:** ???
+ 1. **Quad Tank:** `Y = 8`
 
- 2. **Twin Flank:** ???
+ 2. **Twin Flank:** `Y = 26`
 
- 3. **Triple Shot:** ???
+ 3. **Triple Shot:** `Y = 6`
 
 3. ##### Level 45
- 1. **Triplet:** ???
+ 1. **Triplet:** `Y = 4`
 
- 2. **Penta Shot:** ???
+ 2. **Penta Shot:** `Y = 28`
 
- 3. **Triple Twin:** ???
+ 3. **Triple Twin:** `Y = 36`
 
- 4. **Octo Tank:** ???
+ 4. **Octo Tank:** `Y = 10`
 
-### Machine Gun Class (Complete)
+### Machine Gun Class
 
 1. ##### Level 15
  1. **Machine Gun:** `Y = 14`
@@ -90,7 +90,7 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 3. ##### Level 45
  1. **Hybrid:** `Y = 50`
 
-### Flank Guard Class (Incomplete)
+### Flank Guard Class
 
 1. ##### Level 15
  1. **Flank Guard:** `Y = 16`
@@ -98,15 +98,15 @@ We are still mapping out the Y-values, but the ones we know are as follows:
 2. ##### Level 30
  1. **Tri-Angle:** `Y = 18`
 
- 2. **Quad Tank:** ???
+ 2. **Quad Tank:** `Y = 8`
 
- 3. **Twin Flank:** ???
+ 3. **Twin Flank:** `Y = 26`
 
 3. ##### Level 45
- 1. **Triple Twin:** ???
+ 1. **Triple Twin:** `Y = 36`
 
- 2. **Octo Tank:** ???
+ 2. **Octo Tank:** `Y = 10`
 
- 3. **Booster:** ???
+ 3. **Booster:** `Y = 46`
 
- 4. **Fighter:** ???
+ 4. **Fighter:** `Y = 48`
