@@ -51,7 +51,7 @@ packets' functionality depends on their length:
 
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
 
-* An array of variable size where the first number is 2 contains the ASCII code for the name you choose, followed by a `\0`. For example, if my name were "bob", the sent array would be `[2, 98, 111, 98, 0]`.
+* An array of variable size, where the first number is 2, contains the name you choose in ASCII followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
 
 * More to come as soon as we figure it out!
 
