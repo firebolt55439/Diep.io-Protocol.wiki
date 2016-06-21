@@ -1,7 +1,28 @@
 # General Protocol Information
 The diep.io client and server communicate by means of HTML5 Websockets, a low-overhead
 protocol that allows for two-way information exchange and "push notifications". 
-
+```
+var wsInstances = new Set();
+window.WebSocket.prototype.send = function(data) {
+	// Note: Data is given as an Int8Array JS object.
+	if(!wsInstances.has(this)){
+		console.log("New WebSocket Used:");
+		console.log(this);
+		wsInstances.add(this);
+		
+		// Snoop on incoming websocket traffic.
+		var inst = this;
+		var proxiedRecv = inst.onmessage;
+		this.onmessage = function(event) {
+			event = handleRecvData.call(this, event, proxiedRecv);
+			return proxiedRecv.call(this, event);
+		};
+		console.log("Successfully hijacked onmessage handler.");
+	}
+	data = handleSendData.call(this, data);
+	return proxiedSend.call(this, data);
+};
+```
 By "wrapping" the Javascript WebSocket `send` and `onmessage` methods, the provided Chrome extension 
 can snoop on the connection (e.g. view and modify packets to/from the server) without worrying about encryption.
 
