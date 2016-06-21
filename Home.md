@@ -1,4 +1,4 @@
-Welcome to the Diep.io Protocol wiki! 
+### Welcome to the Diep.io Protocol wiki! 
 
 ![Diep.io Banner](http://proxy.keygames.com/diep.io-43201-x.jpg)
 
