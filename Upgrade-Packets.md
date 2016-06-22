@@ -1,4 +1,4 @@
-_Note: Please read the "Protocol" page to familiarize yourself with the client-to-server_
+_Note: Please read the `Protocol` page to familiarize yourself with the client-to-server_
 _protocol before reading this page._
 # Parameter Upgrades
 Whenever you perform an upgrade, the client sends the server a packet, which
