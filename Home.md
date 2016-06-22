@@ -12,4 +12,4 @@ Then, you can start using the provided Chrome extension to start reading or modi
 the game packets yourself. 
 
 **If you discover anything interesting or have anything you
-can contribute, please add it to the wiki using a pull request!**
+can contribute, please submit a pull request!**
