@@ -72,7 +72,7 @@ Unfortunately, server-to-client communication remains largely undeciphered.
 
 In the client JS code (filename: `d.js`), the (prettified) section of code responsible for
 handling server communications is:
-```
+```javascript
 b.onmessage = function(a) {
 	a = new Uint8Array(a.data);
 	var c = D(a.length);
@@ -103,7 +103,7 @@ _Note: You must scan the packet for a value of `x` that satisfies the given cond
 
 To correctly decode the strings represented as bytes (which are actually UTF-8 or Unicode), the following
 function can be used:
-```
+```javascript
 function decodeUTF8(bytes) {
 	// From: https://gist.github.com/pascaldekloe/62546103a1576803dade9269ccf76330
 	var s = '';
@@ -136,7 +136,7 @@ function decodeUTF8(bytes) {
 ```
 
 A sample leaderboard packet that also contains some special characters (e.g. emoji, accents, etc.) is here for your reference:
-```
+```hexdump
 00000000  00 c9 aa 35 00 11 01 00  00 00 0b cf a9 fd c4 11  |...5............|
 00000010  46 49 47 00 78 78 78 00  5b 6d 67 5d 6d 6f 6f 00  |FIG.xxx.[mg]moo.|
 00000020  00 5b 4d 47 5d 4d 61 73  74 65 72 4f 56 00 56 69  |.[MG]MasterOV.Vi|
