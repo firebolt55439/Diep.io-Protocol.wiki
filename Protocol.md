@@ -90,10 +90,10 @@ The `ka(a, c)` method appears to simply copy the values in array `a` to array `c
 This packet appears to be sent when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed). Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
 _Note: You must scan the packet for a value of `x` that satisfies the given conditions._
 
-|Offset   |Size (bytes)|Value Type |Explanation or Function            |
+|Offset   |Size(s)     |Value Type |Explanation or Function            |
 | ------- | ---------- | --------- | --------------------------------- |
 |+0|1 byte|uint8|Either 0 or 2|
 |x|1 byte|uint8|Value at this offset must be 11|
 |x+8|1 byte|uint8|Value at this offset must be 17|
 |x+9...y|varies|string|Ten null-terminated strings in a row|
-|y+7...|4 bytes per|float32|Score divided by 1000|
+|y+7...|4 bytes each|float32|Ten scores in a row|
