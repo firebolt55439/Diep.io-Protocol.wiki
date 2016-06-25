@@ -25,6 +25,13 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 8. **Movement Speed:** `X = 0`
 
+|X-Value|Parameter Name|
+| ----- | ------------ |
+|`X=14`|**Health Regen**|
+|14|**Health Regen**|
+|14|Health Regen|
+
+
 # Tank Upgrades
 When you perform a tank upgrade, the client sends the server an array of the 
 form `[4, Y]`, where Y corresponds to a certain tank.
