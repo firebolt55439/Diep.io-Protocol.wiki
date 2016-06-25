@@ -28,7 +28,7 @@ The values of X and their corresponding upgrade parameters are as follows:
 |X-Value|Parameter Name|
 | ----- | ------------ |
 |`X=14`|**Health Regen**|
-|14|**Health Regen**|
+|`14`|**Health Regen**|
 |14|Health Regen|
 
 
