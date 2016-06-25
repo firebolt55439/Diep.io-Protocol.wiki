@@ -86,8 +86,21 @@ integer.
 
 The `ka(a, c)` method appears to simply copy the values in array `a` to array `c`, and `va()` appears to be a handler to redraw or update the interface.
 
+## Type Table
+
+_Note: Sizes are given in bytes and all multi-byte values are **little-endian**._
+
+|Name      |Size|Description       |
+| -------- | -- | ---------------- |
+|uint8|1|Unsigned 8-bit int|
+|uint16|2|Unsigned 16-bit int|
+|uint32|4|Unsigned 32-bit int|
+|float32|4|4-bit floating-point|
+|float64|8|double floating-point|
+|string|n/a|Null-terminated UTF-8|
+
 ### Leaderboard Packet
-This packet appears to be sent by the server to the client when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed). 
+This packet appears to be sent by the server to the client when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed).
 
 Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
 
