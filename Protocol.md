@@ -40,7 +40,7 @@ _Note: Sizes are given in bytes and all multi-byte values are **little-endian**.
 |string|n/a|Null-terminated UTF-8 string|
 
 ### Handling Strings
-To correctly decode the strings represented as bytes (which are actually UTF-8 or Unicode), the following
+To correctly decode the strings (which are encoded in UTF-8) represented as bytes, the following
 function can be used:
 ```javascript
 function decodeUTF8(bytes) {
