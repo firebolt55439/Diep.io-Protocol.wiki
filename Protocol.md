@@ -90,8 +90,8 @@ The `ka(a, c)` method appears to simply copy the values in array `a` to array `c
 
 _Note: Sizes are given in bytes and all multi-byte values are **little-endian**._
 
-|Name      |Size|Description       |
-| -------- | -- | ---------------- |
+|Name      |Size |Description       |
+| -------- | --- | ---------------- |
 |uint8|1|Unsigned 8-bit int|
 |uint16|2|Unsigned 16-bit int|
 |uint32|4|Unsigned 32-bit int|
