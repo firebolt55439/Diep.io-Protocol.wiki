@@ -95,8 +95,8 @@ _Note: Sizes are given in bytes and all multi-byte values are **little-endian**.
 |uint8|1|Unsigned 8-bit int|
 |uint16|2|Unsigned 16-bit int|
 |uint32|4|Unsigned 32-bit int|
-|float32|4|4-bit floating-point|
-|float64|8|double floating-point|
+|float32|4|Signed 4-bit float|
+|float64|8|Signed 8-bit float|
 |string|n/a|Null-terminated UTF-8|
 
 ### Leaderboard Packet
