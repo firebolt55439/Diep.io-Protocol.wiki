@@ -66,7 +66,7 @@ An array of size 2 with header value 3 is sent when you upgrade a parameter (for
 
 More information on parameter upgrade packets, including all X and Y-values as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
 
-### Other packets (`0x01`)
+### Other packets (`0x0`)
 * An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
 
 * An array of size 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
@@ -75,14 +75,28 @@ More information on parameter upgrade packets, including all X and Y-values as w
 
 * An array of size 8 has an unknown purpose, but we have observed length-8 packets (just not sure what they do yet).
 
-* An array of size 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about: 
- * Your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
+* An array of size 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
 
- * Your tank location (we believe the server also keeps track of this, however)
+#### Bullet Packet
+An array of at least size 9 that has the last number `1`, for example `[1, -116, -5, -32, 15, -116, -65, -63, 6, 1]`. If auto-fire is turned on, all following packets will have last number `1` (unless you are also moving). 
 
- * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
+Note that all cursor information is encoded as normal in the other fields of the packet.
 
-* More to come as soon as we figure it out!
+#### Movement Packet
+An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last numbers and corresponding directions are as follows:
+
+|Last Number|Direction|
+| --------- | ------- |
+|2|North|
+|4|West|
+|6|Northwest|
+|8|South|
+|12|Southwest|
+|16|East|
+|18|Northeast|
+|24|Southeast|
+
+If you are firing a bullet while moving in any of the above directions, 1 is added to the last number.
 
 # Server-to-Client Communication Protocol
 
