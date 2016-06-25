@@ -91,7 +91,7 @@ This packet appears to be sent by the server to the client when a "violent" chan
 
 Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
 
-_Note: You must scan the packet for a value of `x` that satisfies the given conditions._
+_Note: You must scan the packet for a value of `x` that satisfies the given conditions, and `y` is the location of the last `\0` when you are done parsing the names._
 
 |Offset   |Size(s)     |Value Type |Explanation or Function            |
 | ------- | ---------- | --------- | --------------------------------- |
