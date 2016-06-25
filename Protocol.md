@@ -46,7 +46,7 @@ _Note: Sizes are given in bytes and all multi-byte values are **little-endian**.
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality vary by header (first number) and by length.
 
-All following packets are organized by category and header value.
+All the following packets are organized by category and header value.
 
 ### Name Packet (`0x02`)
 An array of variable size, where the first number is 2, contains the name you choose encoded in UTF-8 followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
