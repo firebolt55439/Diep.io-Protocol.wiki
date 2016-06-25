@@ -27,7 +27,7 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 |`X`|Parameter Name|
 | ----- | ------------ |
-|14|Health Regen|
+|`14`|Health Regen|
 |`12`|Max Health|
 |`10`|Body Damage|
 |`8`|Bullet Speed|
