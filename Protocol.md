@@ -28,7 +28,7 @@ window.WebSocket.prototype.send = function(data) {
 
 ## Type Table
 
-_Note: Sizes are given in bytes and all multi-byte values are **big-endian**._
+_Note: Sizes are given in bytes and all multi-byte values are **little-endian**._
 
 |Name      |Size |Description          |
 | -------- | --- | ------------------- |
@@ -118,15 +118,27 @@ An array of at least size 9 that has the last number `1`, for example `[1, -116,
 Note that all cursor information is encoded as normal in the other fields of the packet.
 
 #### Movement Packet
-An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last byte corresponds to the keys that are currently pressed (all 5 states are added to the stack with a logic OR operation):
+An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last byte corresponds to the keys that are currently pressed, and the corresponding bit is set by a logical OR operation. The five possible masks are as follows:
 
 Key | Code (byte) | Code (binary)
 --- | --- | ---
 Mouse left button | `0x01` | `0b00000001`
-Arrow up | `0x02` | `0b00000010`
-Arrow left | `0x04` | `0b00000100`
-Arrow down | `0x08` | `0b00001000`
-Arrow right | `0x10` | `0b00010000`
+Up Arrow | `0x02` | `0b00000010`
+Left Arrow | `0x04` | `0b00000100`
+Down Arrow | `0x08` | `0b00001000`
+Right Arrow | `0x10` | `0b00010000`
+
+Some examples are as follows:
+|Last Number|Direction|
+-| --------- | ------- |
+-|2|North|
+-|4|West|
+-|6|Northwest|
+-|8|South|
+-|12|Southwest|
+-|16|East|
+-|18|Northeast|
+-|24|Southeast|
 
 # Server-to-Client Communication Protocol
 
