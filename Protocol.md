@@ -33,7 +33,7 @@ window.WebSocket.prototype.send = function(data) {
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality vary by header (first number) and by length.
 
-### Name Packet (header: 2)
+### Name Packet `(header: 2)`
 An array of variable size, where the first number is 2, contains the name you choose encoded in UTF-8 followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
 
 |Offset|Type  |Description    |
