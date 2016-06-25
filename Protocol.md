@@ -4,7 +4,7 @@ protocol that allows for two-way information exchange and "push notifications".
 
 By "wrapping" the Javascript WebSocket `send` and `onmessage` methods, the provided Chrome extension 
 can snoop on the connection (e.g. view and modify packets to/from the server) without worrying about encryption. A relevant code sample from the extension is as follows:
-```
+```javascript
 var wsInstances = new Set();
 window.WebSocket.prototype.send = function(data) {
 	if(!wsInstances.has(this)){
