@@ -66,7 +66,7 @@ An array of size 2 with header value 3 is sent when you upgrade a parameter (for
 
 More information on parameter upgrade packets, including all X and Y-values as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
 
-### Other packets (`0x0`)
+### Other packets (`0x01`)
 * An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
 
 * An array of size 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
