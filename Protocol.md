@@ -87,7 +87,10 @@ integer.
 The `ka(a, c)` method appears to simply copy the values in array `a` to array `c`, and `va()` appears to be a handler to redraw or update the interface.
 
 ### Leaderboard Packet
-This packet appears to be sent when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed). Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
+This packet appears to be sent by the server to the client when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed). 
+
+Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
+
 _Note: You must scan the packet for a value of `x` that satisfies the given conditions._
 
 |Offset   |Size(s)     |Value Type |Explanation or Function            |
