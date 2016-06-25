@@ -28,7 +28,7 @@ window.WebSocket.prototype.send = function(data) {
 
 ## Type Table
 
-_Note: Sizes are given in bytes and all multi-byte values are **little-endian**._
+_Note: Sizes are given in bytes and all multi-byte values are **big-endian**._
 
 |Name      |Size |Description          |
 | -------- | --- | ------------------- |
