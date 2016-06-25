@@ -128,17 +128,18 @@ Left Arrow | `0x04` | `0b00000100`
 Down Arrow | `0x08` | `0b00001000`
 Right Arrow | `0x10` | `0b00010000`
 
-Some examples are as follows:
+Some examples of last numbers and their corresponding directions are as follows:
+
 |Last Number|Direction|
--| --------- | ------- |
--|2|North|
--|4|West|
--|6|Northwest|
--|8|South|
--|12|Southwest|
--|16|East|
--|18|Northeast|
--|24|Southeast|
+| --------- | ------- |
+|2|North|
+|4|West|
+|6|Northwest|
+|8|South|
+|12|Southwest|
+|16|East|
+|18|Northeast|
+|24|Southeast|
 
 # Server-to-Client Communication Protocol
 
