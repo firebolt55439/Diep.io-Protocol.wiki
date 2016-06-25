@@ -101,7 +101,7 @@ An array of size 2 with header value 3 is sent when you upgrade a parameter (for
 
 More information on parameter upgrade packets, including all X and Y-values as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
 
-### Other packets (`0x0`)
+### Other packets (`0x00`)
 * An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
 
 * An array of size 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
@@ -118,20 +118,15 @@ An array of at least size 9 that has the last number `1`, for example `[1, -116,
 Note that all cursor information is encoded as normal in the other fields of the packet.
 
 #### Movement Packet
-An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last numbers and corresponding directions are as follows:
+An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last byte corresponds to the keys that are currently pressed (all 5 states are added to the stack with a logic OR operation):
 
-|Last Number|Direction|
-| --------- | ------- |
-|2|North|
-|4|West|
-|6|Northwest|
-|8|South|
-|12|Southwest|
-|16|East|
-|18|Northeast|
-|24|Southeast|
-
-If you are firing a bullet while moving in any of the above directions, 1 is added to the last number.
+Key | Code (byte) | Code (binary)
+--- | --- | ---
+Mouse left button | `0x01` | `0b00000001`
+Arrow up | `0x02` | `0b00000010`
+Arrow left | `0x04` | `0b00000100`
+Arrow down | `0x08` | `0b00001000`
+Arrow right | `0x10` | `0b00010000`
 
 # Server-to-Client Communication Protocol
 
