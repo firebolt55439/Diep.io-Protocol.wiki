@@ -31,13 +31,17 @@ window.WebSocket.prototype.send = function(data) {
 ![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/IRS1e7o.png)
 
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
-packets' functionality depends on their length:
-* An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
+packets' functionality vary by header (first number) and by length:
 
-* An array of size 2 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
- * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet of the form `[4, Y]` is sent. We are still mapping Y-values to their tank names. 
+* An array of variable size, where the first number is 2, contains the name you choose in ASCII followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
+
+* An array of size 2 with header value 3 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. 
+ * For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet with header 4 of the form `[4, Y]` is sent.
 
  * More information on parameter upgrade packets, including X and Y-values, as well as their corresponding parameters or tanks, is available on the wiki page entitled "Upgrade Packets".
+
+* An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
+
 * An array of size 6 seems to be sent whenever the mouse cursor starts moving over the spawn screen (e.g. when it says "this is the tale of...").
 
 * An array of size 7 also is only sent when viewing the spawn screen, but this one is sent when the cursor _is_ moving (as opposed to starting to move).
@@ -50,8 +54,6 @@ packets' functionality depends on their length:
  * Your tank location (we believe the server also keeps track of this, however)
 
  * And your viewing window. For example, if my top-left corner is at 230x620 and my window size is 1080x1120, I would ask the server to send me all tanks/bullets/etc. in that area).
-
-* An array of variable size, where the first number is 2, contains the name you choose in ASCII followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
 
 * More to come as soon as we figure it out!
 
