@@ -83,6 +83,37 @@ packets' functionality vary by header (first number) and by length.
 
 All the following packets are organized by category and header value.
 
+### Client Info (`0x01`)
+
+#### Bullet Packet
+An array of at least size 9 that has the last number `1`, for example `[1, -116, -5, -32, 15, -116, -65, -63, 6, 1]`. If auto-fire is turned on, all following packets will have last number `1` (unless you are also moving). 
+
+Note that all cursor information is encoded as normal in the other fields of the packet.
+
+#### Movement Packet
+An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last byte corresponds to the keys that are currently pressed, and the corresponding bit is set by a logical OR operation. The five possible masks are as follows:
+
+Key | Code (byte) | Code (binary)
+--- | --- | ---
+Mouse left button | `0x01` | `0b00000001`
+Up Arrow | `0x02` | `0b00000010`
+Left Arrow | `0x04` | `0b00000100`
+Down Arrow | `0x08` | `0b00001000`
+Right Arrow | `0x10` | `0b00010000`
+
+Some examples of last numbers and their corresponding directions are as follows:
+
+|Last Number|Direction|
+| --------- | ------- |
+|2|North|
+|4|West|
+|6|Northwest|
+|8|South|
+|12|Southwest|
+|16|East|
+|18|Northeast|
+|24|Southeast|
+
 ### Name Packet (`0x02`)
 An array of variable size, where the first number is 2, contains the name you choose encoded in UTF-8 followed by a `\0`. For example, if I choose the name "bob", my browser would send the packet `[2, 98, 111, 98, 0]`.
 
@@ -117,35 +148,6 @@ An array of size 1 will simply be an array of size 1 containing only the number 
 
 * An array of size 9 or 10 is only sent when you are either in the game, or observing it, and appears to contain information about your cursor location and angle (e.g. cursor 120 degrees from the center at point AxB, etc.)
 
-#### Bullet Packet
-An array of at least size 9 that has the last number `1`, for example `[1, -116, -5, -32, 15, -116, -65, -63, 6, 1]`. If auto-fire is turned on, all following packets will have last number `1` (unless you are also moving). 
-
-Note that all cursor information is encoded as normal in the other fields of the packet.
-
-#### Movement Packet
-An array of at least size 9 with a last number greater than `1`, for example `[1, -116, -1, -128, 5, -116, -69, -95, 9, 4]`. Last byte corresponds to the keys that are currently pressed, and the corresponding bit is set by a logical OR operation. The five possible masks are as follows:
-
-Key | Code (byte) | Code (binary)
---- | --- | ---
-Mouse left button | `0x01` | `0b00000001`
-Up Arrow | `0x02` | `0b00000010`
-Left Arrow | `0x04` | `0b00000100`
-Down Arrow | `0x08` | `0b00001000`
-Right Arrow | `0x10` | `0b00010000`
-
-Some examples of last numbers and their corresponding directions are as follows:
-
-|Last Number|Direction|
-| --------- | ------- |
-|2|North|
-|4|West|
-|6|Northwest|
-|8|South|
-|12|Southwest|
-|16|East|
-|18|Northeast|
-|24|Southeast|
-
 # Server-to-Client Communication Protocol
 
 ![Server to client communication samples](http://i.imgur.com/2WxcU8h.png)
@@ -176,6 +178,33 @@ Interestingly enough, the `b.events.push([1, c, a.length])` line always appears 
 integer. 
 
 The `ka(a, c)` method appears to simply copy the values in array `a` to array `c`, and `va()` appears to be a handler to redraw or update the interface.
+
+### Server Info (`0x00`)
+This packet may contain information about the server.
+
+|Offset   |Length   |Value Type |Description            |
+| ------- | ------- | --------- | --------------------- |
+|+0|1|uint8|Packet Header|
+|+1|2-3|uint8|Server Uptime|
+|???|???|???|???|
+
+### ??? (`0x02`)
+This packet has an unknown purpose.
+
+### Server Location (`0x04`)
+This packet contains information about the server.
+
+|Offset|Type  |Description    |
+| ---- | ---- | ------------- |
+|+0|uint8|Packet header|
+|+1|string|Server info|
+
+### Heartbeat (`0x05`)
+An array of size 1 will simply be an array of size 1 containing only the number 5 (e.g. `[5]`). These appear to be a heartbeat/keep-alive message and do not contain any other information.
+
+|Offset|Type  |Description    |
+| ---- | ---- | ------------- |
+|+0|uint8|Packet header|
 
 ### Leaderboard Packet
 This packet appears to be sent by the server to the client when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed).
