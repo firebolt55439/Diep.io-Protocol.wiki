@@ -206,7 +206,7 @@ An array of size 1 will simply be an array of size 1 containing only the number 
 | ---- | ---- | ------------- |
 |+0|uint8|Packet header|
 
-### Leaderboard Packet
+### Leaderboard Packet (`0x00` or `0x02`)
 This packet appears to be sent by the server to the client when a "violent" change in the leaderboard occurs (e.g. someone on the leaderboard is killed).
 
 Basic structure of leadership packet is as follows (useful for capturing the leaderboard names as well as their approximate scores).
