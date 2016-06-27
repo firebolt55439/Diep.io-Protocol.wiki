@@ -182,10 +182,10 @@ The `ka(a, c)` method appears to simply copy the values in array `a` to array `c
 ### Server Info (`0x00`)
 This packet may contain information about the server.
 
-|Offset   |Length   |Value Type |Description            |
-| ------- | ------- | --------- | --------------------- |
-|+0|1|uint8|Packet Header|
-|+1|2-3|uint8|Server Uptime|
+|Offset   |Value Type |Description            |
+| ------- | --------- | --------------------- |
+|+0|uint8|Packet Header|
+|+1|uint8[2-3]|Server Uptime|
 |???|???|???|???|
 
 ### ??? (`0x02`)
