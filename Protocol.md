@@ -218,8 +218,8 @@ _Note: You must scan the packet for a value of `x` that satisfies the given cond
 |+0|1 byte|uint8|Either 0 or 2|
 |x|1 byte|uint8|Value at this offset must be 11|
 |x+8|1 byte|uint8|Value at this offset must be 17|
-|x+9...y|varies|string|Ten null-terminated strings in a row|
-|y+7...|4 bytes each|float32|Ten scores in a row|
+|x+9...y|varies|string[10]|Ten null-terminated strings in a row|
+|y+7...|4 bytes each|float32[10]|Ten scores in a row|
 
 A sample leaderboard packet that also contains some special characters (e.g. emoji, accents, etc.) is here for your reference:
 ```
