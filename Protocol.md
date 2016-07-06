@@ -192,7 +192,7 @@ This packet may contain information about the server.
 This packet has an unknown purpose.
 
 ### Server Location (`0x04`)
-This packet contains information about the server.
+This packet contains a message about the server (most likely server name). It cannot be detected by our script.
 
 |Offset|Type  |Description    |
 | ---- | ---- | ------------- |
