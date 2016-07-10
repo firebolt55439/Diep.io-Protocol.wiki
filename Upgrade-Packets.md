@@ -52,6 +52,8 @@ All the Y-values and their corresponding tanks are as follows:
 
  5. **Manager:** `Y = 52`
 
+ 6. **X Hunter:** `Y = 56`
+
 ### Twin Class
 
 1. ##### Level 15
