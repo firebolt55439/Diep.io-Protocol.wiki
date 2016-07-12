@@ -25,9 +25,9 @@ The values of X and their corresponding upgrade parameters are as follows:
 When you perform a tank upgrade, the client sends the server an array of the 
 form `[4, Y]`, where Y corresponds to a certain tank.
 
-Some of the newer tanks are missing in the image.
+Click the image for full resolution.
 
-![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/16213112/f6f5841e-371a-11e6-87cd-89ece1dbca6a.png)
+[![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/16773830/643f113a-4827-11e6-9361-859603b907b6.jpg)](https://cloud.githubusercontent.com/assets/20031853/16773830/643f113a-4827-11e6-9361-859603b907b6.jpg)
 
 All the Y-values and their corresponding tanks are as follows:
 
