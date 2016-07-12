@@ -25,6 +25,8 @@ The values of X and their corresponding upgrade parameters are as follows:
 When you perform a tank upgrade, the client sends the server an array of the 
 form `[4, Y]`, where Y corresponds to a certain tank.
 
+Some of the newer tanks are missing in the image.
+
 ![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/16213112/f6f5841e-371a-11e6-87cd-89ece1dbca6a.png)
 
 All the Y-values and their corresponding tanks are as follows:
@@ -53,6 +55,8 @@ All the Y-values and their corresponding tanks are as follows:
  5. **Manager:** `Y = 52`
 
  6. **X Hunter:** `Y = 56`
+
+ 7. **Predator:** `Y = 60`
 
 ### Twin Class
 
@@ -84,6 +88,8 @@ All the Y-values and their corresponding tanks are as follows:
  1. **Destroyer:** `Y = 20`
 
  2. **Gunner:** `Y = 40`
+
+ 3. **[unnamed upgrade]:** `Y = 58`
 
 3. ##### Level 45
  1. **Hybrid:** `Y = 50`
