@@ -122,7 +122,7 @@ An array of variable size, where the first number is 2, contains the name you ch
 |+0|uint8|Packet header|
 |+1|string|Your chosen name|
 
-### Upgrade Packets (`0x03` or `0x04`)
+### [Upgrade Packets](https://github.com/firebolt55439/Diep.io-Protocol/wiki/Upgrade-Packets) (`0x03` or `0x04`)
 An array of size 2 with header value 3 is sent when you upgrade a parameter (for example, movement speed) and takes the form `[3, X]`. For actual tank upgrades (e.g. to Twin, Tri-Angle, etc.), a packet with header 4 of the form `[4, Y]` is sent.
 
 |Offset|Type  |Description    |
