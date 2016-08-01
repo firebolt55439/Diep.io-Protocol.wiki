@@ -34,10 +34,10 @@ All the Y-values and their corresponding tanks are as follows:
 
 ### Sniper Class
 
-1. ##### Level 15
+1. **Level 15**
  1. **Sniper:** `Y = 12`
 
-2. ##### Level 30
+2. **Level 30**
  1. **Assassin:** `Y = 30`
 
  2. **Overseer:** `Y = 22`
@@ -46,7 +46,7 @@ All the Y-values and their corresponding tanks are as follows:
 
  4. **Trapper:** `Y = 62`
 
-3. ##### Level 45
+3. **Level 45**
  1. **Ranger:** `Y = 44`
 
  2. **Stalker:** `Y = 42`
@@ -71,17 +71,17 @@ All the Y-values and their corresponding tanks are as follows:
 
 ### Twin Class
 
-1. ##### Level 15
+1. **Level 15**
  1. **Twin:** `Y = 2`
 
-2. ##### Level 30
+2. **Level 30**
  1. **Quad Tank:** `Y = 8`
 
  2. **Twin Flank:** `Y = 26`
 
  3. **Triple Shot:** `Y = 6`
 
-3. ##### Level 45
+3. **Level 45**
  1. **Triplet:** `Y = 4`
 
  2. **Penta Shot:** `Y = 28`
@@ -92,32 +92,32 @@ All the Y-values and their corresponding tanks are as follows:
 
 ### Machine Gun Class
 
-1. ##### Level 15
+1. **Level 15**
  1. **Machine Gun:** `Y = 14`
 
-2. ##### Level 30
+2. **Level 30**
  1. **Destroyer:** `Y = 20`
 
  2. **Gunner:** `Y = 40`
 
-3. ##### Level 45
+3. **Level 45**
  1. **Hybrid:** `Y = 50`
 
  2. **Sprayer:** `Y = 58`
 
 ### Flank Guard Class
 
-1. ##### Level 15
+1. **Level 15**
  1. **Flank Guard:** `Y = 16`
 
-2. ##### Level 30
+2. **Level 30**
  1. **Tri-Angle:** `Y = 18`
 
  2. **Quad Tank:** `Y = 8`
 
  3. **Twin Flank:** `Y = 26`
 
-3. ##### Level 45
+3. **Level 45**
  1. **Triple Twin:** `Y = 36`
 
  2. **Octo Tank:** `Y = 10`
@@ -125,3 +125,13 @@ All the Y-values and their corresponding tanks are as follows:
  3. **Booster:** `Y = 46`
 
  4. **Fighter:** `Y = 48`
+
+### Smasher Class
+
+1. **Level 30**
+ 1. **Smasher** `Y = ??`
+
+2. **Level 45**
+ 1. **Mega Smasher** `Y = ??`
+
+ 2. **Landmine** `Y = ??`
