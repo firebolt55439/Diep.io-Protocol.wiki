@@ -44,6 +44,8 @@ All the Y-values and their corresponding tanks are as follows:
 
  3. **Hunter:** `Y = 38`
 
+ 4. **Trapper:** `Y = 62`
+
 3. ##### Level 45
  1. **Ranger:** `Y = 44`
 
@@ -58,6 +60,14 @@ All the Y-values and their corresponding tanks are as follows:
  6. **X Hunter:** `Y = 56`
 
  7. **Predator:** `Y = 60`
+
+ 8. **Gunner Trapper:** `Y = 64`
+
+ 9. **Overtrapper:** `Y = 66`
+
+ 10. **Mega Trapper:** `Y = 68`
+
+ 11. **Tri-Trapper:** `Y = 70`
 
 ### Twin Class
 
@@ -90,10 +100,10 @@ All the Y-values and their corresponding tanks are as follows:
 
  2. **Gunner:** `Y = 40`
 
- 3. **Sprayer:** `Y = 58`
-
 3. ##### Level 45
  1. **Hybrid:** `Y = 50`
+
+ 2. **Sprayer:** `Y = 58`
 
 ### Flank Guard Class
 
