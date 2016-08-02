@@ -76,7 +76,7 @@ function decodeUTF8(bytes) {
 
 # Client-to-Server Communication Protocol
 
-![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/IRS1e7o.png)
+[![Diep.io Packet Logs (Client to Server)](http://i.imgur.com/IRS1e7o.png)](http://i.imgur.com/IRS1e7o.png)
 
 The client always sends the server a Javascript `Int8Array` (an array of 8-bit signed integers). These
 packets' functionality vary by header (first number) and by length.
@@ -150,7 +150,7 @@ An array of size 1 will simply be an array of size 1 containing only the number 
 
 # Server-to-Client Communication Protocol
 
-![Server to client communication samples](http://i.imgur.com/2WxcU8h.png)
+[![Server to client communication samples](http://i.imgur.com/2WxcU8h.png)](http://i.imgur.com/2WxcU8h.png)
 
 The server sends the client an `ArrayBuffer`, with the difference being that these appear to have random length,
 but do somehow communicate the locations/types of other tanks/shapes/etc. Note that we have not deciphered 
