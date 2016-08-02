@@ -129,9 +129,9 @@ All the Y-values and their corresponding tanks are as follows:
 ### Smasher Class
 
 1. **Level 30**
- 1. **Smasher** `Y = ??`
+ 1. **Smasher** `Y = 72`
 
 2. **Level 45**
- 1. **Mega Smasher** `Y = ??`
+ 1. **Mega Smasher** `Y = 74`
 
- 2. **Landmine** `Y = ??`
+ 2. **Landmine** `Y = 76`
