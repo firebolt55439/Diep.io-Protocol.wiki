@@ -105,6 +105,8 @@ All the Y-values and their corresponding tanks are as follows:
 
  2. **Sprayer:** `Y = 58`
 
+ 3. **Auto Gunner** `Y = 78`
+
 ### Flank Guard Class
 
 1. **Level 15**
