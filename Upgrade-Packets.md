@@ -26,9 +26,8 @@ When you perform a tank upgrade, the client sends the server an array of the
 form `[4, Y]`, where Y corresponds to a certain tank.
 
 Click the image for full resolution.
-The unnamed tank is the Sprayer.
 
-[![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/16773830/643f113a-4827-11e6-9361-859603b907b6.jpg)](https://cloud.githubusercontent.com/assets/20031853/16773830/643f113a-4827-11e6-9361-859603b907b6.jpg)
+[![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/17378751/416d19d2-598d-11e6-9475-1e8f7c0d7b75.jpg)](https://cloud.githubusercontent.com/assets/20031853/17378751/416d19d2-598d-11e6-9475-1e8f7c0d7b75.jpg)
 
 All the Y-values and their corresponding tanks are as follows:
 
