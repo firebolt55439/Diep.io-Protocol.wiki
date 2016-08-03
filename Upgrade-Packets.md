@@ -107,8 +107,6 @@ All the Y-values and their corresponding tanks are as follows:
 
  3. **Auto Gunner** `Y = 78`
 
- 4. **Auto Tank** `Y = 80`
-
 ### Flank Guard Class
 
 1. **Level 15**
@@ -121,6 +119,8 @@ All the Y-values and their corresponding tanks are as follows:
 
  3. **Twin Flank:** `Y = 26`
 
+ 4. **[unnamed upgrade]:** `Y = 82`
+
 3. **Level 45**
  1. **Triple Twin:** `Y = 36`
 
@@ -129,6 +129,8 @@ All the Y-values and their corresponding tanks are as follows:
  3. **Booster:** `Y = 46`
 
  4. **Fighter:** `Y = 48`
+
+ 5. **Auto Tank:** `Y = 80`
 
 ### Smasher Class
 
