@@ -35,6 +35,7 @@ _Note: Sizes are given in bytes and all multi-byte values are **little-endian**.
 |uint8|1|Unsigned 8-bit int|
 |uint16|2|Unsigned 16-bit int|
 |uint32|4|Unsigned 32-bit int|
+|int8|1|Signed 8-bit int|
 |float32|4|Signed 4-bit float|
 |float64|8|Signed 8-bit float|
 |string|≥1|Null-terminated UTF-8 string|
@@ -90,9 +91,9 @@ This packet contains information about the player.
 |Offset|Type  |Description    |
 | ---- | ---- | ------------- |
 |+0|uint8|Packet header|
-|+1...3|negative uint8[3]|Cursor X coordinate relative to map|
+|+1...3|int8[3]|Cursor X coordinate relative to map|
 |+4|uint8|???|
-|+5...7|negative uint8[3]|Cursor Y coordinate relative to map|
+|+5...7|int8[3]|Cursor Y coordinate relative to map|
 |+8|uint8|???|
 |+9|uint8|Tank movement and firing|
 
