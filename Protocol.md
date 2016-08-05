@@ -85,6 +85,17 @@ All the following packets are organized by category and header value.
 
 ### Client Info (`0x01`)
 
+This packet contains information about the player.
+
+|Offset|Type  |Description    |
+| ---- | ---- | ------------- |
+|+0|uint8|Packet header|
+|+1...3|negative uint8[3]|Cursor X coordinate relative to map|
+|+4|uint8|???|
+|+5...7|negative uint8[3]|Cursor Y coordinate relative to map|
+|+8|uint8|???|
+|+9|uint8|Tank movement and firing|
+
 #### Bullet Packet
 An array of at least size 9 that has the last number `1`, for example `[1, -116, -5, -32, 15, -116, -65, -63, 6, 1]`. If auto-fire is turned on, all following packets will have last number `1` (unless you are also moving). 
 
