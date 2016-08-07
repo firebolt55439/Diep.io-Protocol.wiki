@@ -118,7 +118,7 @@ All the Y-values and their corresponding tanks are as follows:
 
  3. **Twin Flank:** `Y = 26`
 
- 4. **[unnamed upgrade]:** `Y = 82`
+ 4. **Auto 3:** `Y = 82`
 
 3. **Level 45**
  1. **Triple Twin:** `Y = 36`
@@ -129,7 +129,7 @@ All the Y-values and their corresponding tanks are as follows:
 
  4. **Fighter:** `Y = 48`
 
- 5. **Auto Tank:** `Y = 80`
+ 5. **Auto 5:** `Y = 80`
 
 ### Smasher Class
 
