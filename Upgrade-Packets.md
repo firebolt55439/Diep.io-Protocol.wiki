@@ -11,14 +11,14 @@ The values of X and their corresponding upgrade parameters are as follows:
 
 |`X`|Parameter Name|
 | ----- | ------------ |
-|`04`|Health Regen|
-|`06`|Max Health|
-|`00`|Body Damage|
-|`02`|Bullet Speed|
-|`12`|Bullet Penetration|
-|`14`|Bullet Damage|
-|`08`|Reload|
-|`10`|Movement Speed|
+|`12`|Health Regen|
+|`14`|Max Health|
+|`08`|Body Damage|
+|`10`|Bullet Speed|
+|`04`|Bullet Penetration|
+|`06`|Bullet Damage|
+|`00`|Reload|
+|`02`|Movement Speed|
 
 
 # Tank Upgrades
