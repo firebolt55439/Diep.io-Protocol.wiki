@@ -30,6 +30,7 @@ Click the image for full resolution.
 [![Diep.io Tank Tree](https://cloud.githubusercontent.com/assets/20031853/17378751/416d19d2-598d-11e6-9475-1e8f7c0d7b75.jpg)](https://cloud.githubusercontent.com/assets/20031853/17378751/416d19d2-598d-11e6-9475-1e8f7c0d7b75.jpg)
 
 All the Y-values and their corresponding tanks are as follows:
+EDIT: Values have been shuffled by the game, so now these are incorrect.
 
 ### Sniper Class
 
