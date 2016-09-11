@@ -55,5 +55,3 @@ A special packet chunk can be found when the player dies, containing the name of
 |+0|1 byte|uint8|Either 0 or 2|
 |x|1 byte|uint8|Value at this offset must be 6|
 |x+1|varies|string|Name of entity that killed player|
-
-For example, if I was killed by a blue pentagon, I would be able to find `[6, 80, 101, 110, 116, 97, 103, 111, 110, 0]` within a packet sent by the server. This translates to a `0x06` followed by `"Pentagon"` followed by a null terminator.
