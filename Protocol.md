@@ -219,4 +219,4 @@ An array of size 1 will simply be an array of size 1 containing only the number 
 |+0|uint8|Packet header|
 
 ### Leaderboard Packet (`0x00` or `0x02`)
-<moved to [Server Packets](https://github.com/firebolt55439/Diep.io-Protocol/wiki/Server-Packets)>
+This section has been moved to [Server Packets](https://github.com/firebolt55439/Diep.io-Protocol/wiki/Server-Packets)
