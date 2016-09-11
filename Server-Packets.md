@@ -53,5 +53,5 @@ A special packet chunk can be found when the player dies, containing the name of
 |Offset   |Size(s)     |Value Type |Explanation or Function            |
 | ------- | ---------- | --------- | --------------------------------- |
 |+0|1 byte|uint8|Either 0 or 2|
-|x|1 byte|uint8|Value at this offset must be 6|
+|x|1 byte|uint8|Some weird action identifier|
 |x+1|varies|string|Name of entity that killed player|
